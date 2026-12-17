@@ -7,18 +7,18 @@
 <meta name="claude:search" content="A one-page website for Babov’s Approach, a personal training brand, listing all services: 1-on-1 personal training, group classes, workshops and seminars, and digital programs. Shows prices, upcoming events and a contact button. Opens with a full-width dark photo of a trainer from behind. Dark burgundy and red color scheme. Clean, simple, mobile-friendly landing page.">
 <meta name="theme-color" content="#14000a">
 <style>
-:root{--bg:#14000a;--card:linear-gradient(160deg,#310015 0%,#1d000d 100%);--text:#fff1ec;--muted:#c9a3a0;--accent:#e5261a;--accent-bright:#ff4d3d;--accent-text:#fff;--line:rgba(255,77,61,.22);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14000a;--card:linear-gradient(160deg,#310015 0%,#1d000d 100%);--text:#fff1ec;--muted:#c9a3a0;--accent:#e5261a;--accent-bright:#ff4d3d;--accent-text:#fff;--line:rgba(255,77,61,.22)}}
-:root[data-theme="dark"]{--bg:#14000a;--card:linear-gradient(160deg,#310015 0%,#1d000d 100%);--text:#fff1ec;--muted:#c9a3a0;--accent:#e5261a;--accent-bright:#ff4d3d;--accent-text:#fff;--line:rgba(255,77,61,.22)}
+:root{--bg:#14000a;--card:linear-gradient(160deg,#310015 0%,#1d000d 100%);--text:#fff1ec;--muted:#c9a3a0;--accent:#d2352b;--accent-bright:#ee5a4d;--accent-text:#fff;--line:rgba(238,90,77,.2);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14000a;--card:linear-gradient(160deg,#310015 0%,#1d000d 100%);--text:#fff1ec;--muted:#c9a3a0;--accent:#d2352b;--accent-bright:#ee5a4d;--accent-text:#fff;--line:rgba(238,90,77,.2)}}
+:root[data-theme="dark"]{--bg:#14000a;--card:linear-gradient(160deg,#310015 0%,#1d000d 100%);--text:#fff1ec;--muted:#c9a3a0;--accent:#d2352b;--accent-bright:#ee5a4d;--accent-text:#fff;--line:rgba(238,90,77,.2)}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
-body{margin:0;background:radial-gradient(700px 500px at 100% 900px,rgba(255,96,32,.13),transparent 70%),radial-gradient(700px 500px at 0% 1600px,rgba(229,38,26,.12),transparent 70%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+body{margin:0;background:radial-gradient(700px 500px at 100% 900px,rgba(255,96,32,.10),transparent 70%),radial-gradient(700px 500px at 0% 1600px,rgba(210,53,43,.09),transparent 70%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
 main{max-width:720px;margin:0 auto;padding:32px 20px 56px}
 h1{font-size:2rem;line-height:1.15;margin:0 0 10px}
 h2{font-size:.85rem;margin:44px 0 14px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-bright);font-weight:700}
 p{margin:0}
 .lead{color:var(--muted);font-size:1.05rem;margin-bottom:22px}
-.btn{display:inline-block;background:var(--accent);color:var(--accent-text);padding:13px 22px;border-radius:999px;font-weight:700;letter-spacing:.01em;text-decoration:none;box-shadow:0 8px 28px rgba(229,38,26,.35)}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-text);padding:13px 22px;border-radius:999px;font-weight:700;letter-spacing:.01em;text-decoration:none;box-shadow:0 8px 28px rgba(210,53,43,.25)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:12px}
 .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
 .card h3{margin:0 0 4px;font-size:1.1rem;font-weight:700}
@@ -32,7 +32,7 @@ p{margin:0}
 .hero h1::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:var(--accent-bright);margin-top:16px}
 .hero .lead{color:rgba(255,255,255,.9);text-shadow:0 1px 10px rgba(0,0,0,.6)}
 main{padding-top:8px!important}
-.spots{display:inline-flex;align-items:center;gap:7px;font-size:.78rem;font-weight:700;color:var(--accent-bright);background:rgba(255,45,31,.12);border:1px solid rgba(255,77,61,.4);border-radius:999px;padding:4px 11px;white-space:nowrap}
+.spots{display:inline-flex;align-items:center;gap:7px;font-size:.78rem;font-weight:700;color:var(--accent-bright);background:rgba(238,90,77,.11);border:1px solid rgba(238,90,77,.35);border-radius:999px;padding:4px 11px;white-space:nowrap}
 .spots i{width:7px;height:7px;border-radius:50%;background:var(--accent-bright);animation:pulse 1.8s ease-in-out infinite}
 @keyframes pulse{50%{opacity:.35}}
 @media (prefers-reduced-motion:reduce){.spots i{animation:none}}
@@ -41,7 +41,7 @@ main{padding-top:8px!important}
 .notify summary::-webkit-details-marker{display:none}
 .notify summary.btn{padding:9px 16px;font-size:.9rem}
 .nbox{margin-top:12px}
-.field{display:block;width:100%;padding:12px 14px;margin-top:10px;border-radius:12px;border:1px solid var(--line);background:radial-gradient(700px 500px at 100% 900px,rgba(255,96,32,.13),transparent 70%),radial-gradient(700px 500px at 0% 1600px,rgba(229,38,26,.12),transparent 70%),var(--bg);color:var(--text);font:inherit;font-size:16px}
+.field{display:block;width:100%;padding:12px 14px;margin-top:10px;border-radius:12px;border:1px solid var(--line);background:radial-gradient(700px 500px at 100% 900px,rgba(255,96,32,.10),transparent 70%),radial-gradient(700px 500px at 0% 1600px,rgba(210,53,43,.09),transparent 70%),var(--bg);color:var(--text);font:inherit;font-size:16px}
 footer{margin-top:40px;color:var(--muted);font-size:.9rem}
 </style>
 </head>
@@ -87,7 +87,7 @@ footer{margin-top:40px;color:var(--muted);font-size:.9rem}
   <div class="card">
     <h3>Train anywhere, on your own time</h3>
     <p class="muted">Structured 8–12 week programs that automatically adapt to your level and update weekly.</p>
-    <span class="tag">Join the waitlist</span>
+    <span class="tag">Coming soon</span>
   </div>
 
   
